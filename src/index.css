@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here.
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 205 100% 23%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 205 100% 23%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 205 100% 23%;
+
+    --primary: 202 100% 33%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 205 100% 23%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 202 20% 50%;
+
+    --accent: 25 90% 54%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 202 100% 33%;
+
+    --radius: 0.75rem;
+
+    /* Logística Delfín Brand Colors */
+    --brand-blue: 202 100% 33%;
+    --brand-blue-dark: 205 100% 23%;
+    --brand-orange: 25 90% 54%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(202 100% 33%) 0%, hsl(205 100% 23%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(25 90% 54%) 0%, hsl(25 100% 48%) 100%);
+    --gradient-overlay: linear-gradient(180deg, rgba(0, 62, 115, 0.9) 0%, rgba(0, 102, 166, 0.85) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 2px 4px rgba(0, 62, 115, 0.08);
+    --shadow-md: 0 4px 12px rgba(0, 62, 115, 0.12);
+    --shadow-lg: 0 8px 24px rgba(0, 62, 115, 0.16);
+    --shadow-glow: 0 0 40px rgba(244, 122, 33, 0.3);
+
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 205 100% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 205 100% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 205 100% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 202 100% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 205 100% 20%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 205 40% 20%;
+    --muted-foreground: 210 20% 70%;
+
+    --accent: 25 90% 54%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 205 40% 25%;
+    --input: 205 40% 25%;
+    --ring: 202 100% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
