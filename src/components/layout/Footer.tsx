@@ -79,8 +79,8 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start gap-2">
                 <Mail size={18} className="mt-1 text-accent shrink-0" />
-                <a href="mailto:logisticaeldelfin@gmail.com" className="text-sm text-primary-foreground/90 hover:text-accent transition-colors">
-                  logisticaeldelfin@gmail.com
+                <a href="mailto:contacto@logisticadelfin.com" className="text-sm text-primary-foreground/90 hover:text-accent transition-colors">
+                  contacto@logisticadelfin.com
                 </a>
               </li>
               <li className="flex items-start gap-2">
@@ -115,12 +115,12 @@ const Footer = () => {
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-primary-foreground/80">
             <p>© {currentYear} Logística Delfín SAS. Todos los derechos reservados.</p>
             <div className="flex gap-6">
-              <a href="#" className="hover:text-accent transition-colors">
+              <Link to="/terminos-y-condiciones" className="hover:text-accent transition-colors">
                 Términos y Condiciones
-              </a>
-              <a href="#" className="hover:text-accent transition-colors">
+              </Link>
+              <Link to="/politica-de-privacidad" className="hover:text-accent transition-colors">
                 Política de Privacidad
-              </a>
+              </Link>
             </div>
           </div>
         </div>

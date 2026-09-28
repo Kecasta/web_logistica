@@ -64,6 +64,7 @@ const CoverageMap = () => {
           style={{ left: `${city.x}%`, top: `${city.y}%` }}
           onMouseEnter={() => setHoveredCity(city)}
           onMouseLeave={() => setHoveredCity(null)}
+          onClick={() => setHoveredCity((prev) => (prev?.id === city.id ? null : city))}
         >
           <div className="relative">
             {/* Punto interactivo */}
@@ -111,7 +112,7 @@ const CoverageMap = () => {
         <div className="absolute top-8 left-1/2 -translate-x-1/2 animate-bounce-slow">
           <div className="bg-primary/80 text-primary-foreground px-4 py-2 rounded-full text-xs font-bold flex items-center gap-2 backdrop-blur-sm">
             <Info className="w-4 h-4" />
-            Pasa el mouse sobre los puntos para explorar
+            Toca los puntos para explorar
           </div>
         </div>
       )}

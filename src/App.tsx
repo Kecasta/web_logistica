@@ -10,6 +10,8 @@ import Services from "./pages/Services";
 import Coverage from "./pages/Coverage";
 import Gallery from "./pages/Gallery";
 import Contact from "./pages/Contact";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import TermsConditions from "./pages/TermsConditions";
 import NotFound from "./pages/NotFound";
 import ScrollToTop from "./components/layout/ScrollToTop";
 
@@ -30,6 +32,8 @@ const App = () => (
             <Route path="/cobertura" element={<Coverage />} />
             <Route path="/galeria" element={<Gallery />} />
             <Route path="/contacto" element={<Contact />} />
+            <Route path="/politica-de-privacidad" element={<PrivacyPolicy />} />
+            <Route path="/terminos-y-condiciones" element={<TermsConditions />} />
             <Route path="*" element={<NotFound />} />
           </Route>
         </Routes>

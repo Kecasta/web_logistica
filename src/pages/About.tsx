@@ -8,7 +8,6 @@ import { Card, CardContent } from "@/components/ui/card";
 import { CheckCircle, ShieldCheck, Target, Eye } from "lucide-react";
 import SEO from "@/components/layout/SEO";
 import logoImage from "@/assets/logo-delfin.png";
-import equipoHumano from "@/assets/equipo_humano.png";
 
 const About = () => {
   // Valores corporativos de la empresa
@@ -104,47 +103,34 @@ const About = () => {
       {/* Equipo Humano */}
       <section className="py-24 overflow-hidden">
         <div className="container mx-auto px-4">
-          <div className="flex flex-col lg:flex-row items-center gap-16 max-w-6xl mx-auto">
-            <div className="lg:w-1/2 space-y-8 animate-fade-right">
-              <h2 className="text-4xl md:text-5xl font-extrabold text-primary italic leading-tight">
-                Nuestro Capital Humano
-              </h2>
-              <p className="text-xl text-muted-foreground leading-relaxed font-light">
-                En Logística Delfín SAS, entendemos que la tecnología es el motor, pero la excelencia la define nuestra gente. Contamos con un equipo interdisciplinario apasionado por la logística.
-              </p>
-              <div className="space-y-6">
-                <div className="flex items-center gap-6 bg-card p-6 rounded-2xl shadow-sm border border-primary/5 hover:shadow-md transition-shadow">
-                  <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
-                    <CheckCircle className="text-primary w-8 h-8" />
-                  </div>
-                  <div>
-                    <h4 className="text-xl font-bold text-primary">Capacitación Continua</h4>
-                    <p className="text-muted-foreground">Entrenamientos constantes en seguridad vial y eficiencia operativa.</p>
-                  </div>
-                </div>
-                <div className="flex items-center gap-6 bg-card p-6 rounded-2xl shadow-sm border border-accent/5 hover:shadow-md transition-shadow">
-                  <div className="w-14 h-14 bg-accent/10 rounded-full flex items-center justify-center shrink-0">
-                    <CheckCircle className="text-accent w-8 h-8" />
-                  </div>
-                  <div>
-                    <h4 className="text-xl font-bold text-primary">Cultura de Puntualidad</h4>
-                    <p className="text-muted-foreground">Compromiso innegociable con el tiempo y las necesidades de nuestros clientes.</p>
-                  </div>
-                </div>
+          <div className="max-w-4xl mx-auto text-center space-y-8 animate-fade-up">
+            <span className="inline-block bg-primary text-primary-foreground px-6 py-2 rounded-full font-bold italic">
+              Gente que mueve <span className="text-accent">tu futuro</span>
+            </span>
+            <h2 className="text-4xl md:text-5xl font-extrabold text-primary italic leading-tight">
+              Nuestro Capital Humano
+            </h2>
+            <p className="text-xl text-muted-foreground leading-relaxed font-light">
+              En Logística Delfín SAS, entendemos que la tecnología es el motor, pero la excelencia la define nuestra gente. Contamos con un equipo interdisciplinario apasionado por la logística.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto mt-12">
+            <div className="flex items-center gap-6 bg-card p-6 rounded-2xl shadow-sm border border-primary/5 hover:shadow-md transition-shadow">
+              <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center shrink-0">
+                <CheckCircle className="text-primary w-8 h-8" />
+              </div>
+              <div>
+                <h4 className="text-xl font-bold text-primary">Capacitación Continua</h4>
+                <p className="text-muted-foreground">Entrenamientos constantes en seguridad vial y eficiencia operativa.</p>
               </div>
             </div>
-            <div className="lg:w-1/2 relative animate-fade-left">
-              <div className="relative group">
-                <div className="absolute -inset-4 bg-accent/20 rounded-[3rem] blur-2xl opacity-50 group-hover:opacity-100 transition-opacity duration-500" />
-                <img 
-                  src={equipoHumano} 
-                  alt="Equipo Logística Delfín SAS" 
-                  className="relative rounded-[2.5rem] shadow-2xl border-4 border-white object-cover w-full h-[500px] transform transition-transform duration-700 group-hover:scale-[1.02]" 
-                />
-                <div className="absolute -bottom-8 -left-8 bg-primary text-primary-foreground px-10 py-6 rounded-3xl shadow-2xl z-20 hidden md:block">
-                  <span className="block text-2xl font-black italic">Gente que mueve</span>
-                  <span className="block text-accent font-bold text-lg">Tu Futuro</span>
-                </div>
+            <div className="flex items-center gap-6 bg-card p-6 rounded-2xl shadow-sm border border-accent/5 hover:shadow-md transition-shadow">
+              <div className="w-14 h-14 bg-accent/10 rounded-full flex items-center justify-center shrink-0">
+                <CheckCircle className="text-accent w-8 h-8" />
+              </div>
+              <div>
+                <h4 className="text-xl font-bold text-primary">Cultura de Puntualidad</h4>
+                <p className="text-muted-foreground">Compromiso innegociable con el tiempo y las necesidades de nuestros clientes.</p>
               </div>
             </div>
           </div>

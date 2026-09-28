@@ -8,6 +8,7 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
+import emailjs from "@emailjs/browser";
 import { Mail, Phone, MapPin, Send, Loader2, MessageSquare, Navigation } from "lucide-react";
 import SEO from "@/components/layout/SEO";
 import CoverageMap from "@/components/CoverageMap";
@@ -51,23 +52,42 @@ const Contact = () => {
   });
 
   // Manejador de envío del formulario
+  // NOTA: envío temporal vía EmailJS mientras no existe el backend propio de
+  // Leads (módulo en la app Logística Delfín). Ver plan de fases del proyecto.
   async function onSubmit(values: z.infer<typeof formSchema>) {
     setIsSubmitting(true);
-    
-    // Simulación de envío a servidor
-    await new Promise((resolve) => setTimeout(resolve, 2000));
-    
-    console.log(values);
-    setIsSubmitting(false);
-    
-    // Notificación de éxito
-    toast({
-      title: "Mensaje Enviado",
-      description: "Gracias por contactarnos. Un asesor te responderá pronto.",
-      variant: "default",
-    });
-    
-    form.reset();
+
+    try {
+      await emailjs.send(
+        import.meta.env.VITE_EMAILJS_SERVICE_ID,
+        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+        {
+          from_name: values.fullName,
+          from_email: values.email,
+          phone: values.phone,
+          subject: values.subject,
+          message: values.message,
+        },
+        { publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY }
+      );
+
+      toast({
+        title: "Mensaje Enviado",
+        description: "Gracias por contactarnos. Un asesor te responderá pronto.",
+        variant: "default",
+      });
+
+      form.reset();
+    } catch (error) {
+      console.error("Error al enviar el formulario de contacto:", error);
+      toast({
+        title: "No se pudo enviar tu mensaje",
+        description: "Intenta de nuevo en unos minutos o escríbenos directamente a contacto@logisticadelfin.com.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   }
 
   return (
@@ -111,7 +131,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h3 className="font-bold text-lg">Escríbenos</h3>
-                  <p className="text-muted-foreground">logisticaeldelfin@gmail.com</p>
+                  <p className="text-muted-foreground">contacto@logisticadelfin.com</p>
                 </div>
               </CardContent>
             </Card>

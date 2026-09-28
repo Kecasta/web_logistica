@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nueva solicitud de cotización</title>
+</head>
+<body style="margin:0; padding:0; background-color:#f4f6f8; font-family: Arial, Helvetica, sans-serif;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f4f6f8; padding: 32px 0;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="background-color:#ffffff; border-radius:16px; overflow:hidden; box-shadow:0 4px 16px rgba(0,0,0,0.08);">
+
+          <!-- Header con marca -->
+          <tr>
+            <td style="background-color:#006BA8; padding: 28px 32px;" align="left">
+              <img src="https://logisticadelfin.com/logo-email.png" alt="Logística Delfín SAS" width="56" height="56" style="display:block; border:0; vertical-align:middle;" />
+            </td>
+          </tr>
+
+          <!-- Franja de acento -->
+          <tr>
+            <td style="background-color:#F37820; height:6px; line-height:6px; font-size:0;">&nbsp;</td>
+          </tr>
+
+          <!-- Título -->
+          <tr>
+            <td style="padding: 32px 32px 8px 32px;">
+              <p style="margin:0; color:#F37820; font-weight:bold; font-size:13px; letter-spacing:1px; text-transform:uppercase;">
+                Nueva solicitud desde el sitio web
+              </p>
+              <h1 style="margin:8px 0 0 0; color:#006BA8; font-size:24px; font-style:italic;">
+                {{subject}}
+              </h1>
+            </td>
+          </tr>
+
+          <!-- Datos del contacto -->
+          <tr>
+            <td style="padding: 16px 32px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;">
+                <tr>
+                  <td style="padding: 12px 0; border-bottom:1px solid #eef1f4; color:#6b7280; font-size:13px; width:120px;">Nombre</td>
+                  <td style="padding: 12px 0; border-bottom:1px solid #eef1f4; color:#111827; font-size:15px; font-weight:bold;">{{from_name}}</td>
+                </tr>
+                <tr>
+                  <td style="padding: 12px 0; border-bottom:1px solid #eef1f4; color:#6b7280; font-size:13px;">Correo</td>
+                  <td style="padding: 12px 0; border-bottom:1px solid #eef1f4; color:#111827; font-size:15px;">
+                    <a href="mailto:{{from_email}}" style="color:#006BA8; text-decoration:none;">{{from_email}}</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding: 12px 0; border-bottom:1px solid #eef1f4; color:#6b7280; font-size:13px;">Teléfono</td>
+                  <td style="padding: 12px 0; border-bottom:1px solid #eef1f4; color:#111827; font-size:15px;">{{phone}}</td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Mensaje -->
+          <tr>
+            <td style="padding: 8px 32px 32px 32px;">
+              <p style="margin:0 0 8px 0; color:#6b7280; font-size:13px;">Mensaje</p>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color:#f4f6f8; border-radius:12px;">
+                <tr>
+                  <td style="padding: 16px 20px; color:#111827; font-size:15px; line-height:1.6;">
+                    {{message}}
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- CTA -->
+          <tr>
+            <td style="padding: 0 32px 32px 32px;" align="left">
+              <a href="mailto:{{from_email}}"
+                 style="display:inline-block; background-color:#006BA8; color:#ffffff; text-decoration:none; font-weight:bold; font-size:14px; padding: 12px 28px; border-radius:999px;">
+                Responder a {{from_name}}
+              </a>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background-color:#f4f6f8; padding: 20px 32px; text-align:center;">
+              <p style="margin:0; color:#9ca3af; font-size:12px;">
+                Logística Delfín SAS · Movemos tu futuro<br />
+                Este correo se generó automáticamente desde el formulario de contacto de logisticadelfin.com
+              </p>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
